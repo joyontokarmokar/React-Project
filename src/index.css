@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+.container {
+    @apply max-w-[1320px] mx-auto
+}
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --shadow-service: 0px 0px 10px 2px rgba(0, 0, 0, 0.25);
+}
+@layer {
+.menu ul li a, .mobile-menu a {
+    font-family: "Inter", sans-serif;
+    color: #fff;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 700;
+    transition: all linear .3s;
+}
+.mobile-menu a {
+    font-family: "Inter", sans-serif;
+    color: #fff;
+    font-size: 21px;
+    line-height: 28px;
+    font-weight: 600;
+    transition: all linear .3s;
+}
+.menu ul li a:hover {
+    font-weight: 700;
+    color: #6A4DF4;
+}
+.mobile-menu a:hover {
+    font-weight: 700;
+    color: #6A4DF4;
+}
+.slick-dots li button {
+    width: 24px!important;
+    height: 24px!important;
+    background: #4756DF!important;
+    border-radius: 50%!important;
+    position: relative;
+}
+.slick-dots li button:before {
+    color: transparent!important;
+}
+.slick-dots li.slick-active button {
+    background-color: #fff!important;
+}
+.slick-dots li.slick-active button::before {
+    width: 16px!important;
+    height: 16px!important;
+    background-color: #4756DF!important;
+    border-radius: 50%!important;
+    top: 50%!important;
+    left: 50%!important;
+    transform: translate(-50%,-50%)!important;
+}
+.slick-dots {
+    bottom: -125px!important;
+}
+.slick-center .item {
+    background-color: #F4EFEF;
+}
+
+}
